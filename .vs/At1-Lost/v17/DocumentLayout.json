@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|C:\\Users\\mouad\\source\\repos\\At1-Lost\\at1-lost\\ajoutproduit.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|solutionrelative:at1-lost\\ajoutproduit.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|C:\\Users\\mouad\\source\\repos\\At1-Lost\\at1-lost\\ajoutproduit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|solutionrelative:at1-lost\\ajoutproduit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|C:\\Users\\mouad\\source\\repos\\At1-Lost\\at1-lost\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|solutionrelative:at1-lost\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|C:\\Users\\mouad\\source\\repos\\At1-Lost\\at1-lost\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|solutionrelative:at1-lost\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|c:\\users\\mouad\\source\\repos\\at1-lost\\at1-lost\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|solutionrelative:at1-lost\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|c:\\users\\mouad\\source\\repos\\at1-lost\\at1-lost\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|solutionrelative:at1-lost\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|C:\\Users\\mouad\\source\\repos\\At1-Lost\\at1-lost\\content\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AB476398-12EF-450B-A03F-3F4F363B13D1}|At1-Lost\\At1-Lost.csproj|solutionrelative:at1-lost\\content\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Site.Master",
+              "RelativeDocumentMoniker": "At1-Lost\\Site.Master",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Site.Master",
+              "RelativeToolTip": "At1-Lost\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-21T17:18:02.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Content\\style.css",
+              "RelativeDocumentMoniker": "At1-Lost\\Content\\style.css",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Content\\style.css",
+              "RelativeToolTip": "At1-Lost\\Content\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-18T21:17:48.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AjoutProduit.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\AjoutProduit.aspx.cs",
+              "RelativeDocumentMoniker": "At1-Lost\\AjoutProduit.aspx.cs",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\AjoutProduit.aspx.cs",
+              "RelativeToolTip": "At1-Lost\\AjoutProduit.aspx.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAKcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T21:16:44.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AjoutProduit.aspx",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\AjoutProduit.aspx",
+              "RelativeDocumentMoniker": "At1-Lost\\AjoutProduit.aspx",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\AjoutProduit.aspx",
+              "RelativeToolTip": "At1-Lost\\AjoutProduit.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-18T21:15:58.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "At1-Lost\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Login.aspx.cs",
+              "RelativeToolTip": "At1-Lost\\Login.aspx.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T21:14:57.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Login.aspx",
+              "RelativeDocumentMoniker": "At1-Lost\\Login.aspx",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Login.aspx",
+              "RelativeToolTip": "At1-Lost\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-18T21:14:00.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Web.config",
+              "RelativeDocumentMoniker": "At1-Lost\\Web.config",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\At1-Lost\\At1-Lost\\Web.config",
+              "RelativeToolTip": "At1-Lost\\Web.config",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-18T21:12:50.882Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 20px;
+    color: #333;
+}
+
+h2 {
+    color: #007BFF;
+    text-align: center;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    max-width: 700px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+asp\:Button, input[type="submit"], button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+    asp\:Button:hover, input[type="submit"]:hover, button:hover {
+        background-color: #0056b3;
+    }
+
+.gridview {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .gridview th, .gridview td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .gridview th {
+        background-color: #007BFF;
+        color: white;
+    }
+
+    .gridview tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .gridview tr:hover {
+        background-color: #e9e9e9;
+    }
+
+asp\:Image {
+    border-radius: 8px;
+}
+
+
+/* Bouton deconnexion */
+.btn-deconnexion {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    float: right;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+    .btn-deconnexion:hover {
+        background-color: #c82333;
+    }
+
+/* Boutons dans la GridView */
+a.btn-detail, .gridview a, .gridview button {
+    background-color: #17a2b8;
+    color: white !important;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin: 2px;
+    display: inline-block;
+}
+
+    .gridview a:hover, .gridview button:hover {
+        background-color: #138496;
+    }
+
+.gridview .btn-action {
+    background-color: #007bff;
+    color: white !important;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin: 2px;
+    display: inline-block;
+    font-size: 0.9em;
+}
+
+    .gridview .btn-action:hover {
+        background-color: #0056b3;
+    }
+
+.gridview .btn-danger {
+    background-color: #dc3545;
+}
+
+    .gridview .btn-danger:hover {
+        background-color: #c82333;
+    }
+
+.gridview .btn-update {
+    background-color: #28a745;
+}
+
+    .gridview .btn-update:hover {
+        background-color: #218838;
+    }
+
